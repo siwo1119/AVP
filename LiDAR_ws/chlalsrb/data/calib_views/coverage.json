@@ -1,0 +1,11 @@
+{
+ "tilt-left": "000_tilt-left.png",
+ "tilt-down": "001_tilt-down.png",
+ "center-far": "002_center-far.png",
+ "pos-BR": "002_center-far.png",
+ "center-mid": "003_center-mid.png",
+ "tilt-up": "004_tilt-up.png",
+ "tilt-right": "005_tilt-right.png",
+ "tilt-strong": "005_tilt-right.png",
+ "roll-ccw": "006_roll-ccw.png"
+}

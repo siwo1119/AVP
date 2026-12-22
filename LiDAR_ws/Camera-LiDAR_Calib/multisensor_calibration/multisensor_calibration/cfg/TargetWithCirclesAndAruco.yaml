@@ -1,0 +1,36 @@
+%YAML:1.0
+board_width: 0.915
+board_height: 0.610
+marker_size: 0.150
+
+# Printed markers are 4x4, ids 100-103 -- verified by running detection over every
+# predefined dictionary against a frame of the board.
+aruco_dictionary: "DICT_4X4_250"
+
+marker_ids:
+    rows: 4
+    cols: 1
+    dt: i
+    data: [100, 101, 103, 102]
+
+marker_positions:
+    rows: 4
+    cols: 2
+    dt: f
+    data: [-0.390,  0.260,    # ID 100: top-left
+            0.240,  0.260,    # ID 101: top-right
+            0.240, -0.110,    # ID 103: bottom-right
+           -0.390, -0.110]    # ID 102: bottom-left
+
+cutouts:
+    rows: 1
+    cols: 12
+    dt: f
+    data: [1,  0.000,  0.100, 0.080,
+           1, -0.130, -0.070, 0.080,
+           1,  0.140, -0.070, 0.080]
+
+min_marker_detection: 2
+
+cad_model_mesh: "calibration_target_3holes_cad_mesh_900x600.ply"
+cad_model_cloud: "calibration_target_3holes_cad_cloud_900x600.ply"

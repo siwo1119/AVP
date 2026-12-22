@@ -1,0 +1,15 @@
+# 원본 데이터는 올리지 않는다 (코드·문서·결과만)
+__pycache__/
+*.pyc
+*.bin
+*.npy
+*.npz
+*.zip
+*.avi
+*.mp4
+*.pcap
+*.bag
+*.db3
+build/
+install/
+log/

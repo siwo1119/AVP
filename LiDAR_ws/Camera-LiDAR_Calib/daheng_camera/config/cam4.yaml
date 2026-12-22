@@ -1,0 +1,20 @@
+image_width: 2048
+image_height: 1200
+camera_name: cam4
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [2069.56767987, 0, 1026.12664009, 0, 2068.74931092, 587.692372494, 0, 0, 1]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.0271749302493, 0.165670174293, 3.81809203204e-05, 0.0014212331652, -0.00182605632146]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [2069.56767987, 0, 1026.12664009, 0, 0, 2068.74931092, 587.692372494, 0, 0, 0, 1, 0]

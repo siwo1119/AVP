@@ -1,0 +1,20 @@
+image_width: 2048
+image_height: 1200
+camera_name: cam3
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [2055.953438, 0, 1031.19543018, 0, 2055.88370236, 583.146012748, 0, 0, 1]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.0300749943006, 0.198936786507, -0.000655874657712, 0.00150809616882, -0.143927407384]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [2055.953438, 0, 1031.19543018, 0, 0, 2055.88370236, 583.146012748, 0, 0, 0, 1, 0]
